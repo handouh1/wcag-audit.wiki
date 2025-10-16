@@ -13,4 +13,8 @@
 
 
 **### Handmatige test**
-### -Als je op tab drukt kan je naar alle belangrijke stukken van de page.
+### - Als je op tab drukt kan je gelijk alle links skippen.
+### - Als je op tab drukt kan je naar alle belangrijke stukken van de page.
+### - Als ik de screen reader wil activeren dan druk ik op Ctrl + Win + enter, ik merk dat de screen reader goed werkt.
+### - Als ik de kleuren contrast test merk ik dat dit niet voor alle gebruikers leesbaar zal zijn.
+
