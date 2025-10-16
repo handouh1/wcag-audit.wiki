@@ -5,3 +5,8 @@
 * Button heeft geen tekst, sommige gebruikers zijn afhankelijk van teksten op een page.
 ### Goede uitkomsten:
 * 
+<img width="711" height="666" alt="image" src="https://github.com/user-attachments/assets/2c43cb47-1d41-48b7-b741-7e2f242d0ba0" />
+
+### De kleuren contrast van de teksten van h2 zijn moeilijk leesbaar voor de gebruikers, ze hebben te weinig contrast.
+### **Oplossen in code:**
+### Je zou in css color kunnen veranderen i =n bijvoorbeeld wit of een andere kleur die wel duidelijk leesbaar is op donkerblauw.
