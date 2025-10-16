@@ -10,3 +10,7 @@
 ### De kleuren contrast van de teksten van h2 zijn moeilijk leesbaar voor de gebruikers, ze hebben te weinig contrast.
 ### **Oplossen in code:**
 ### Je zou in css color kunnen veranderen i =n bijvoorbeeld wit of een andere kleur die wel duidelijk leesbaar is op donkerblauw.
+
+
+**### Handmatige test**
+### -Als je op tab drukt kan je naar alle belangrijke stukken van de page.
